@@ -1,0 +1,12 @@
+[project]
+name = "wiggler"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pynput>=1.8.1",
+]
+
+[project.scripts]
+wiggler = "main:main"
